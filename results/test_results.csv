@@ -1,0 +1,5 @@
+model,line_precision,line_recall,line_f1,incidents_hit,incidents_total,incident_rate
+frozen,0.996,0.98,0.988,226,277,0.816
+adaptive,0.997,0.981,0.989,236,277,0.852
+delayed,0.996,0.98,0.988,227,277,0.819
+hybrid,0.996,0.98,0.988,226,277,0.816
